@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exposé : Bases de données</title>
+  <style>
+    html{scroll-behavior: smooth;} 
+    body {
+      font-family: Arial, sans-serif;
+      background: #050739;
+      color: #ffffff;
+      line-height: 1.5;
+      margin: 0;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    nav {
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #f6f6f6;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    section {
+      background: #240346;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 25px;
+      border: 1px solid #0a011c8b;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .exemple {
+      background: #000000;
+      padding: 10px;
+      margin: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Exposé : Bases de données - MySQL, SQLite, MongoDB</h1>
+  <nav>
+    <a href="#intro">Introduction</a>
+    <a href="#mysql">MySQL</a>
+    <a href="#sqlite">SQLite</a>
+    <a href="#mongodb">MongoDB</a>
+    <a href="#comparaison">Comparaison</a>
+    <a href="#conclusion">Conclusion</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- Introduction -->
+  <section id="intro">
+    <h2>Introduction</h2>
+    <p>Les bases de données sont des systèmes qui permettent de stocker, organiser et gérer des informations. Elles sont essentielles pour les sites web, applications et systèmes informatiques modernes. Nous allons découvrir trois types populaires : MySQL, SQLite et MongoDB.</p>
+  </section>
+
+  <!-- MySQL -->
+  <section id="mysql">
+    <h2>MySQL</h2>
+    <p>est un Système de Gestion de Base de Données Relationnelle (SGBDR). Il stocke les données dans des tables reliées entre elles et utilise le langage SQL pour manipuler les informations.</p>
+    <div class="exemple">
+      Exemple : Une boutique en ligne peut utiliser MySQL pour gérer ses clients, commandes et produits grâce à des tables reliées.
+    </div>
+    <p>MySQL est idéal pour les applications nécessitant une <strong>structure stable</strong>, des <strong>transactions fiables</strong> et une <strong>intégrité des données</strong>.</p>
+  </section>
+
+  <!-- SQLite -->
+  <section id="sqlite">
+    <h2>SQLite</h2>
+    <p> est une base de données relationnelle légère. Elle ne nécessite pas de serveur et stocke la base dans un simple fichier.</p>
+    <div class="exemple">
+      Exemple : Une application mobile comme un carnet de notes peut utiliser SQLite pour stocker les données localement.
+    </div>
+    <p>SQLite est idéal pour les projets <strong>simples ou embarqués</strong> et pour les <strong>applications mobiles</strong> ou locales.</p>
+  </section>
+
+  <!-- MongoDB -->
+  <section id="mongodb">
+    <h2>MongoDB</h2>
+    <p>est une base de données NoSQL qui stocke les données sous forme de <strong>documents JSON</strong>. Elle est très flexible et permet de gérer de grandes quantités d'informations.</p>
+    <div class="exemple">
+      Exemple : Une application de réseau social peut utiliser MongoDB pour stocker les profils utilisateurs, messages et publications avec des structures différentes.
+    </div>
+    <p>MongoDB est adapté aux <strong>données variées et volumineuses</strong>, et il est facilement évolutif grâce au <strong>scaling horizontal</strong>.</p>
+  </section>
+
+  <!-- Comparaison -->
+  <section id="comparaison">
+    <h2>Comparaison des bases de données</h2>
+    <p>Voici un résumé des différences :</p>
+    <div class="exemple">
+      <ul>
+        <li><strong>MySQL :</strong> Relationnelle, tables fixes, transactions fiables.</li>
+        <li><strong>SQLite :</strong> Relationnelle légère, fichier unique, idéale pour les applications locales.</li>
+        <li><strong>MongoDB :</strong> NoSQL, documents JSON, flexible, adaptée aux gros volumes de données.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Conclusion -->
+  <section id="conclusion">
+    <h2>Conclusion</h2>
+    <p>MySQL, SQLite et MongoDB sont trois solutions de bases de données adaptées à différents besoins. MySQL est robuste pour les systèmes stables et relationnels, SQLite est léger et pratique pour les projets locaux, et MongoDB est flexible et performant pour les applications modernes nécessitant de grandes quantités de données non structurées.</p>
+  </section>
+
+</main>
+
+</body>
+</html>
